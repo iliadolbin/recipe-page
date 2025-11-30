@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    line-height: 1.6;
+    padding-bottom: 100px;
+}
+
+
+.header {
+    padding: 20px 40px;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.steps {
+    display: flex;
+    gap: 40px;
+    padding: 20px 40px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.step {
+    opacity: 0.5;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: default;
+}
+
+.step span {
+    font-weight: normal;
+    text-transform: none;
+}
+
+.step.active {
+    opacity: 1;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+
+.challenge-card {
+    margin: 40px auto;
+    max-width: 1000px;
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 40px;
+    border: 1px solid #e0e0e0;
+}
+
+.challenge-image img {
+    width: 260px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+.labels {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.label {
+    background: #eee;
+    padding: 3px 8px;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.label.free { background: #e8f4ff; color: #0070d1; }
+.label.tech { background: #ffe8e8; color: #d10000; }
+.label.new { background: #eaffea; color: #389400; }
+
+h2 {
+    margin: 10px 0;
+}
+
+.btn {
+    margin-top: 15px;
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: #4e74ff;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #3358e0;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 2px solid #4e74ff;
+    color: #4e74ff;
+}
+
+.btn.outline:hover {
+    background: #4e74ff;
+    color: white;
+}
+
+
+.two-columns {
+    max-width: 1000px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.column {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e4e4e4;
+}
+
+.column ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+
+.ideas-box {
+    max-width: 1000px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin: 40px auto;
+}
+
+.ideas-box ol {
+    padding-left: 20px;
+}
+
+
+.faq {
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+.faq details {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.faq summary {
+    font-weight: bold;
+}
+
+
+.footer {
+    width: 100%;
+    padding: 40px 60px;
+    background: #ffffff;
+    border-top: 1px solid #eee;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-left {
+    max-width: 380px;
+}
+
+.footer-logo {
+    margin-bottom: 30px;
+}
+
+.footer-title {
+    font-size: 26px;
+    color: #34549e;
+    margin-bottom: 10px;
+}
+
+.footer-text {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.subscribe-box {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.subscribe-box input {
+    padding: 15px;
+    width: 230px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.subscribe-box button {
+    padding: 15px 30px;
+    background: #d9234a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-links {
+    display: flex;
+    gap: 80px;
+}
+
+.footer-links .col h3 {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.footer-links .col a {
+    display: block;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 12px;
+    text-decoration: none;
+}
+
+.footer-links .col a:hover {
+    text-decoration: underline;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.footer-socials img {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
+
+
+.footer-bottom {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+    font-size: 15px;
+}
+
+.footer-bottom-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #555;
+}
+
+.footer-bottom-links a:hover {
+    text-decoration: underline;
+}
